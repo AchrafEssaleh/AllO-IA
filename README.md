@@ -330,5 +330,14 @@ jetson/                installation, lancement, reprise des réglages
 tests/                 tests automatiques (combiné simulé, faux llama.cpp et faux Ollama)
 ```
 
-**Licences** : le code est libre. Phonon 40M est sous licence CC BY-NC 4.0 (usage non
-commercial) ; vérifiez les licences des autres modèles sur leurs pages.
+## Licence
+
+Le code d'AlloIA est sous **licence MIT** (voir le fichier [`LICENSE`](LICENSE)) : chacun peut
+le réutiliser, le modifier et le redistribuer librement, y compris dans un projet commercial, à
+condition de garder la mention de copyright et le texte de la licence. Il est fourni sans
+aucune garantie.
+
+Cette licence ne concerne que le code. Les modèles téléchargés à l'installation gardent leurs
+propres licences : la voix **Phonon 40M** est sous licence **CC BY-NC 4.0** (usage non
+commercial), donc un AlloIA complet avec cette voix ne peut pas être vendu tel quel. Vérifiez
+aussi la licence de Gemma 4 sur [la page du modèle](https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF).
