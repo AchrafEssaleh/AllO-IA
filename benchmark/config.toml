@@ -1,0 +1,21 @@
+[audio]
+mic_rate=24000
+chunk_duration_ms=80
+gemma_rate=16000
+max_duration=30
+pause_s=1.3
+
+[gemma]
+server_url="http://127.0.0.1:8090"
+
+[whisper]
+model_size="small"
+device="mps"
+compute_type="float16"
+language="auto"
+
+[benchmark]
+pilot_manifest= "data/pilot_manifest.csv"
+full_manifest= "data/full_manifest.csv"
+warmup_audio= "data/test_parole_bruit_silence.m4a"
+output_dir="results"
